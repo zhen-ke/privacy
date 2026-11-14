@@ -40,7 +40,7 @@ We respect your privacy rights under global regulations, including the GDPR and 
 | App | Network Access | Special Notes |
 |-----|----------------|---------------|
 | AppStash | Apple's App Store / iTunes services & StoreKit only | Clipboard is read only when you explicitly tap "Paste App Store Link". Exports are plain JSON files you choose to store or share. If iCloud sync is enabled, data syncs to your private Apple iCloud database — never to our servers. |
-| Wuwei | Apple's Background Assets CDN only (dictionary packs) | All typing and user-created words stay on device — the keyboard extension contains no network code. Dictionary updates are public table files fetched from Apple's servers; no user data is sent. Feedback is a user-initiated email draft (app version, data version, settings snapshot — never input content). |
+| Wuwei | None — no network requests | All typing and user-created words stay on device — the keyboard extension contains no network code, and the main app does not contact any server. Dictionary updates ship inside app updates via the App Store; you may also import dictionary table files locally by your own choice. Feedback is a user-initiated email draft (app version, data version, settings snapshot — never input content). |
 
 ## 7. Changes to This Privacy Policy
 
