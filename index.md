@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** November 14, 2026
+**Last updated:** December 5, 2026
 
 This Privacy Policy applies to all applications published by zhen-ke (hereinafter referred to as "the Apps"). It explains our policies regarding the collection, use, and disclosure of information when you use our Apps.
 
@@ -40,7 +40,7 @@ We respect your privacy rights under global regulations, including the GDPR and 
 | App | Network Access | Special Notes |
 |-----|----------------|---------------|
 | AppStash | Apple's App Store / iTunes services & StoreKit only | Clipboard is read only when you explicitly tap "Paste App Store Link". Exports are plain JSON files you choose to store or share. If iCloud sync is enabled, data syncs to your private Apple iCloud database — never to our servers. |
-| Wuwei | None — no network requests | All typing and user-created words stay on device — the keyboard extension contains no network code, and the main app does not contact any server. Dictionary updates ship inside app updates via the App Store; you may also import dictionary table files locally by your own choice. Feedback is a user-initiated email draft (app version, data version, settings snapshot — never input content). |
+| Yi Wubi (易五笔) | None — no network requests | All typing and user-created words stay on device — the keyboard extension contains no network code, and the main app does not contact any server. Full Access is optional and used only to let the keyboard share on-device user words with the container app and to enable haptic feedback; user words and snapshots are stored as local files on the device or in the app-group container and are never transmitted. Dictionary updates ship inside app updates via the App Store; you may also import dictionary table files locally by your own choice. Feedback is a user-initiated email draft (app version, data version, settings snapshot — never input content). |
 
 ## 7. Changes to This Privacy Policy
 
